@@ -1,0 +1,63 @@
+@font-face {
+    font-family: 'Londrina';
+    src: url('/assets/LondrinaOutline-Regular.ttf');
+}
+
+.square {
+    position: absolute;
+    width: 179px;
+    height: 179px;
+    background-color: #FFF6A0;
+    padding: 16px;
+}
+
+.price>h1 {
+    width: 36px;
+    height: 24px;
+    transform: rotate(-90deg);
+    font-family: Helvetica;
+    font-weight: 700;
+    font-size: 21px;
+    color: #F44242;
+}
+
+.price>h2 {
+    width: 33px;
+    height: 21px;
+    transform: rotate(-90deg);
+    font-family: Helvetica;
+    font-weight: 300;
+    font-size: 21px;
+    color: #666666;
+}
+
+.price {
+    float: right;
+}
+
+.product-name {
+    position: absolute;
+    width: 165px;
+    height: 27px;
+    font-family: Helvetica;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    bottom: 0;
+}
+
+.product-icon {
+    position: absolute;
+    width: 48px;
+    height: 123px;
+    transform: rotate(17.11deg);
+    top: 6px;
+    left: 16px;
+    font-family: "Londrina";
+    font-weight: 400;
+    font-size: 104px;
+    line-height: 100%;
+    color: #A93B3B26;
+}

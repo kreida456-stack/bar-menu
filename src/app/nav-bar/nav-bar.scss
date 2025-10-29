@@ -1,0 +1,35 @@
+nav ul {
+    position: sticky;
+    left: 0;
+    right: 0;
+    list-style: none;
+    padding: 0;
+    display: flex;
+    height: 55px;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    width: 430px;
+}
+
+nav {
+    margin: 0;
+    padding: 0;
+}
+
+button {
+    min-width: 80px;
+    white-space: nowrap;
+    min-height: 55px;
+    border: 0;
+    padding: 16px;
+    height: 23px;
+    font-family: Helvetica;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    background: #999999;
+}
+
+button .active {
+    color: #F44242;
+}
